@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RPG M.A.G.A. Survivor</title>
+  <meta name="description" content="Four heroes against the horde. A survival RPG for Android.">
+  <link rel="icon" href="icon.png">
+  <style>
+    @font-face { font-family: Lilita; src: url(LilitaOne-Regular.ttf); font-display: swap; }
+    * { box-sizing: border-box; margin: 0; }
+    body { min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; color: #2b1a2e;
+      font: 600 18px/1.55 system-ui, sans-serif; background: #7b4fd0 radial-gradient(#8a60dc 4px, transparent 5px) 0 0 / 28px 28px; }
+    main { width: 100%; max-width: 480px; padding: 32px 28px; text-align: center; background: #fff6e2;
+      border: 5px solid #2b1a2e; border-radius: 28px; }
+    img { width: 168px; height: 168px; border-radius: 34px; border: 5px solid #2b1a2e; }
+    h1 { margin: 20px 0 12px; font: 400 36px/1.1 Lilita, system-ui, sans-serif; }
+    p + p { margin-top: 12px; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    a { flex: 1 1 180px; padding: 13px 16px; color: #2b1a2e; text-decoration: none; font: 400 20px/1.2 Lilita, system-ui, sans-serif;
+      background: #ffc72e; border: 4px solid #2b1a2e; border-radius: 18px; box-shadow: inset 0 -5px #ee9f1a; }
+    a:hover, a:focus-visible { background: #ffd65f; }
+    html[lang=it] .en, html[lang=en] .it { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="icon.png" alt="">
+    <h1>RPG M.A.G.A. Survivor</h1>
+    <div class="it" lang="it">
+      <p>Un mago, un arciere, un guardiano e un assassino. Tu ne scegli uno, l'orda arriva comunque.</p>
+      <p>Resisti, sali di livello e trova il portale per il mondo successivo. In arrivo su Android.</p>
+      <nav><a href="https://terabyte84.github.io/privacy_policy_maga/">Privacy</a><a href="mailto:mario.lagana.ml@gmail.com">Scrivimi</a></nav>
+    </div>
+    <div class="en" lang="en">
+      <p>A mage, an archer, a guardian and an assassin. You pick one, the horde shows up either way.</p>
+      <p>Hold out, level up and find the portal to the next world. Coming soon to Android.</p>
+      <nav><a href="https://terabyte84.github.io/privacy_policy_maga/">Privacy</a><a href="mailto:mario.lagana.ml@gmail.com">Write to me</a></nav>
+    </div>
+  </main>
+  <script>document.documentElement.lang = navigator.language.startsWith('it') ? 'it' : 'en';</script>
+</body>
+</html>
